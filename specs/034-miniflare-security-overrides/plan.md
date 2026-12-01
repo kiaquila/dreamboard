@@ -24,3 +24,11 @@ Rebase onto protected main, retarget the Miniflare selectors, regenerate the
 lockfile, and update the exact protected dependency graph in durable
 documentation. Run frozen install and full preflight, then complete exact-head
 GitHub checks and native Codex review before merge.
+
+## Wrangler 4.166.0 update (PR #81)
+
+Merge protected main into the Dependabot branch, retarget the Miniflare
+selectors, update the Undici pin and exact release-age exception, and
+regenerate the lockfile. Verify the resolved dependency graph with a frozen
+install and full local CI, then complete exact-head GitHub checks and native
+Codex review before the required pre-merge wait.
