@@ -31,3 +31,10 @@ continues to enforce `sharp@0.35.5` and `undici@7.30.1`.
 Wrangler 4.162.0 selects Miniflare 5.20261113.0-beta. Retarget both
 parent-qualified selectors to that release so subsequent lockfile regeneration
 continues to enforce `sharp@0.35.5` and `undici@7.30.1`.
+
+## Wrangler 4.166.0 update (PR #81)
+
+Wrangler 4.166.0 selects Miniflare 5.20261119.0-beta. Retarget both
+parent-qualified selectors to that release, preserve `sharp@0.35.5`, advance
+the protected Undici edge to `undici@7.30.2`, and keep the exact release-age
+exception and durable dependency graph synchronized with the lockfile.

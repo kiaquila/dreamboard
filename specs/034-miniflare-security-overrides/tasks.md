@@ -32,3 +32,13 @@
 - [x] Pass a frozen install and the full local preflight (911/911 tests).
 - [ ] Resolve the fixed P1 review thread and obtain final-head Codex output.
 - [ ] Confirm every required check is green, wait two minutes, merge, and verify.
+
+## Wrangler 4.166.0 update (PR #81)
+
+- [x] Merge the latest protected main into the Dependabot branch.
+- [x] Retarget both Miniflare selectors and synchronize the Undici pin,
+      release-age exception, lockfile, and durable dependency graph.
+- [x] Pass a frozen install and the full local CI suite (912/912 tests).
+- [x] Reply to and resolve the fixed P2 review thread.
+- [ ] Pass exact-head GitHub checks and obtain final-head Codex output.
+- [ ] Wait two minutes after final merge-ready verification, merge, and verify.
