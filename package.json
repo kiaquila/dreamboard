@@ -22,10 +22,10 @@
     "worktree:new": "node scripts/new-worktree.mjs"
   },
   "devDependencies": {
-    "html-validate": "^11.21.1",
+    "html-validate": "^11.24.0",
     "pngjs": "7.0.0",
     "prettier": "^3.10.1",
-    "wrangler": "4.166.0"
+    "wrangler": "4.170.0"
   },
   "packageManager": "pnpm@10.33.0",
   "engines": {
@@ -36,8 +36,8 @@
     "overrides": {
       "brace-expansion": "5.0.9",
       "fast-uri": "3.1.9",
-      "miniflare@5.20261119.0-beta>sharp": "0.35.5",
-      "miniflare@5.20261119.0-beta>undici": "7.30.2",
+      "miniflare@5.20261129.0-beta>sharp": "0.35.5",
+      "miniflare@5.20261129.0-beta>undici": "7.30.2",
       "ws": "8.23.0"
     }
   }
