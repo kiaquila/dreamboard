@@ -145,9 +145,9 @@ or scope-wide exceptions are not part of the normal dependency workflow.
 When a direct dependency update changes the exact transitive parent selected by
 an existing targeted override, update that selector and regenerate the lockfile
 in the same pull request so the security remediation remains effective.
-Wrangler 4.166.0 selects Miniflare 5.20261119.0-beta. The explicit protected
-edges remain `miniflare@5.20261119.0-beta>sharp`, pinned to `sharp@0.35.5`, and
-`miniflare@5.20261119.0-beta>undici`, pinned to `undici@7.30.2`.
+Wrangler 4.170.0 selects Miniflare 5.20261129.0-beta. The explicit protected
+edges remain `miniflare@5.20261129.0-beta>sharp`, pinned to `sharp@0.35.5`, and
+`miniflare@5.20261129.0-beta>undici`, pinned to `undici@7.30.2`.
 The fast-uri override is `3.1.9`. Exact release-age exceptions for
 `sharp@0.35.5`, `fast-uri@3.1.9`, and `undici@7.30.2` remediate the relevant
 advisories without disabling the seven-day policy for other versions.
