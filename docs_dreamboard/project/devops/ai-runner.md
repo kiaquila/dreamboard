@@ -155,6 +155,9 @@ Re-evaluate these pins whenever Wrangler changes its exact Miniflare parent;
 retarget them or document their retirement in the same PR.
 The repository-wide `fast-uri` override is pinned to `3.1.9` to remediate
 GHSA-hrr3-gc8f-f4qj in the transitive dependency graph.
+The repository-wide `ws` override is pinned to `8.23.0` to remediate
+GHSA-37g9-w4hg-h9qr in the transitive dependency graph. Its exact release-age
+exception permits only that patched version through the normal seven-day hold.
 
 ## Gemini Operational Note
 
